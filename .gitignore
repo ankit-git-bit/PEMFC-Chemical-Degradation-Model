@@ -1,0 +1,34 @@
+# MATLAB autosave and backup files
+*.asv
+*.autosave
+*.slxc
+*.mex*
+*.mexa64
+*.mexw64
+*.mexmaci64
+
+# MATLAB workspace and data
+*.mat
+
+# Logs
+*.log
+
+# LaTeX auxiliary files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.synctex.gz
+*.toc
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Compressed files
+*.zip
